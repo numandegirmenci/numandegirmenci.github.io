@@ -8,32 +8,32 @@ const SOCIAL_URLS = {
 
 const PREVIEWS = [
   {
-    title: 'Günİzi',
-    description: 'Android / Ses kaydı ve yerel analiz',
-    image: './assets/gunizi.svg',
-    alt: 'Günİzi için temsili Android uygulama görseli',
-    href: 'https://github.com/numandegirmenci/gunizi-android'
+    "title": "Belge İzi",
+    "description": "Android / Belge tarama ve PDF",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22760%22%20viewBox%3D%220%200%201200%20760%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312313e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23101522%22%2F%3E%3C%2FlinearGradient%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2248%22%20height%3D%2248%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M48%200H0V48%22%20fill%3D%22none%22%20stroke%3D%22%2352c9be%22%20opacity%3D%22.09%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22760%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%22760%22%20fill%3D%22url(%23grid)%22%2F%3E%3Ccircle%20cx%3D%22950%22%20cy%3D%22100%22%20r%3D%22290%22%20fill%3D%22%2352c9be%22%20opacity%3D%22.07%22%2F%3E%3Cg%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%3Ctext%20x%3D%2292%22%20y%3D%22142%22%20font-size%3D%2220%22%20letter-spacing%3D%223%22%20font-weight%3D%22700%22%20fill%3D%22%2352c9be%22%3EANDROID%20%C2%B7%20BELGE%20TARAMA%3C%2Ftext%3E%3Ctext%20x%3D%2288%22%20y%3D%22248%22%20font-size%3D%2276%22%20font-weight%3D%22750%22%20fill%3D%22%23f5f7ff%22%3EBelge%20%C4%B0zi%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22302%22%20font-size%3D%2224%22%20fill%3D%22%23c1cbda%22%3EGeli%C5%9Ftirme%20a%C5%9Famas%C4%B1nda%3C%2Ftext%3E%3Crect%20x%3D%2292%22%20y%3D%22364%22%20width%3D%22365%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%2352c9be%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22650%22%20font-size%3D%2219%22%20fill%3D%22%23a9b5c8%22%20letter-spacing%3D%222%22%3ETEMSiLi%20PROJE%20G%C3%96RSELi%3C%2Ftext%3E%3Crect%20x%3D%22655%22%20y%3D%22100%22%20width%3D%22430%22%20height%3D%22560%22%20rx%3D%2242%22%20fill%3D%22%23101724%22%20stroke%3D%22%2352c9be%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22684%22%20y%3D%22127%22%20width%3D%22372%22%20height%3D%22113%22%20rx%3D%2222%22%20fill%3D%22%2312313e%22%2F%3E%3Ctext%20x%3D%22710%22%20y%3D%22197%22%20font-size%3D%2242%22%20fill%3D%22%2352c9be%22%3E%E2%96%A4%3C%2Ftext%3E%3Ctext%20x%3D%22776%22%20y%3D%22195%22%20font-size%3D%2230%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f7ff%22%3EBelge%20%C4%B0zi%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22266%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22307%22%20r%3D%2213%22%20fill%3D%22%2352c9be%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22315%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EBelge%20tarama%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22371%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22412%22%20r%3D%2213%22%20fill%3D%22%2352c9be%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22420%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EOCR%20%E2%80%A2%20PDF%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22476%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22517%22%20r%3D%2213%22%20fill%3D%22%2352c9be%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22525%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3ED%C3%BCzenle%20ve%20payla%C5%9F%3C%2Ftext%3E%3Crect%20x%3D%22800%22%20y%3D%22625%22%20width%3D%22140%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22%2352c9be%22%20opacity%3D%22.7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+    "alt": "Belge İzi için temsili proje görseli",
+    "href": "#project-belge"
   },
   {
-    title: 'Türkçe PDF OCR',
-    description: 'Tarayıcı / Belge ve tablo inceleme',
-    image: './assets/ocr.svg',
-    alt: 'Türkçe PDF OCR için temsili belge analizi görseli',
-    href: 'https://github.com/numandegirmenci/vivaldi-turkce-pdf-ocr'
+    "title": "Mesaj İzi",
+    "description": "Android / Akıllı SMS yönetimi",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22760%22%20viewBox%3D%220%200%201200%20760%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2320264b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23101522%22%2F%3E%3C%2FlinearGradient%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2248%22%20height%3D%2248%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M48%200H0V48%22%20fill%3D%22none%22%20stroke%3D%22%239db4ff%22%20opacity%3D%22.09%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22760%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%22760%22%20fill%3D%22url(%23grid)%22%2F%3E%3Ccircle%20cx%3D%22950%22%20cy%3D%22100%22%20r%3D%22290%22%20fill%3D%22%239db4ff%22%20opacity%3D%22.07%22%2F%3E%3Cg%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%3Ctext%20x%3D%2292%22%20y%3D%22142%22%20font-size%3D%2220%22%20letter-spacing%3D%223%22%20font-weight%3D%22700%22%20fill%3D%22%239db4ff%22%3EANDROID%20%C2%B7%20AKILLI%20SMS%3C%2Ftext%3E%3Ctext%20x%3D%2288%22%20y%3D%22248%22%20font-size%3D%2276%22%20font-weight%3D%22750%22%20fill%3D%22%23f5f7ff%22%3EMesaj%20%C4%B0zi%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22302%22%20font-size%3D%2224%22%20fill%3D%22%23c1cbda%22%3EA%C3%A7%C4%B1k%20kaynak%20%C2%B7%20%C3%96nizleme%3C%2Ftext%3E%3Crect%20x%3D%2292%22%20y%3D%22364%22%20width%3D%22365%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%239db4ff%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22650%22%20font-size%3D%2219%22%20fill%3D%22%23a9b5c8%22%20letter-spacing%3D%222%22%3ETEMSiLi%20PROJE%20G%C3%96RSELi%3C%2Ftext%3E%3Crect%20x%3D%22655%22%20y%3D%22100%22%20width%3D%22430%22%20height%3D%22560%22%20rx%3D%2242%22%20fill%3D%22%23101724%22%20stroke%3D%22%239db4ff%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22684%22%20y%3D%22127%22%20width%3D%22372%22%20height%3D%22113%22%20rx%3D%2222%22%20fill%3D%22%2320264b%22%2F%3E%3Ctext%20x%3D%22710%22%20y%3D%22197%22%20font-size%3D%2242%22%20fill%3D%22%239db4ff%22%3E%E2%9C%89%3C%2Ftext%3E%3Ctext%20x%3D%22776%22%20y%3D%22195%22%20font-size%3D%2230%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f7ff%22%3EMesaj%20%C4%B0zi%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22266%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22307%22%20r%3D%2213%22%20fill%3D%22%239db4ff%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22315%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EAk%C4%B1ll%C4%B1%20gelen%20kutusu%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22371%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22412%22%20r%3D%2213%22%20fill%3D%22%239db4ff%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22420%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EFinans%20%E2%80%A2%20Faturalar%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22476%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22517%22%20r%3D%2213%22%20fill%3D%22%239db4ff%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22525%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EDo%C4%9Frulama%20kodlar%C4%B1%3C%2Ftext%3E%3Crect%20x%3D%22800%22%20y%3D%22625%22%20width%3D%22140%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22%239db4ff%22%20opacity%3D%22.7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+    "alt": "Mesaj İzi için temsili proje görseli",
+    "href": "https://github.com/numandegirmenci/MesajIzi"
   },
   {
-    title: 'İş ve Yanıt Radarı',
-    description: 'Outlook / Açık işler ve yanıt takibi',
-    image: './assets/outlook.svg',
-    alt: 'Outlook İş ve Yanıt Radarı için temsili görev panosu',
-    href: 'https://github.com/numandegirmenci/outlook-is-yanit-radari'
+    "title": "Günİzi",
+    "description": "Android / Ses kaydı ve yerel analiz",
+    "image": "./assets/gunizi.svg",
+    "alt": "Günİzi için temsili Android uygulama görseli",
+    "href": "https://github.com/numandegirmenci/gunizi-android"
   },
   {
-    title: 'PDF Sağ Tıkla Yazdır',
-    description: 'Windows / Hızlı yazdırma aracı',
-    image: './assets/pdf-tools.svg',
-    alt: 'Windows PDF yazdırma için temsili bağlam menüsü',
-    href: 'https://github.com/numandegirmenci/windows-pdf-sag-tik-yazdir'
+    "title": "Bildirim İzi",
+    "description": "Android / Bildirim yönetimi prototipi",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22760%22%20viewBox%3D%220%200%201200%20760%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23393020%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23101522%22%2F%3E%3C%2FlinearGradient%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2248%22%20height%3D%2248%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M48%200H0V48%22%20fill%3D%22none%22%20stroke%3D%22%23e8c277%22%20opacity%3D%22.09%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22760%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%22760%22%20fill%3D%22url(%23grid)%22%2F%3E%3Ccircle%20cx%3D%22950%22%20cy%3D%22100%22%20r%3D%22290%22%20fill%3D%22%23e8c277%22%20opacity%3D%22.07%22%2F%3E%3Cg%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%3Ctext%20x%3D%2292%22%20y%3D%22142%22%20font-size%3D%2220%22%20letter-spacing%3D%223%22%20font-weight%3D%22700%22%20fill%3D%22%23e8c277%22%3EANDROID%20%C2%B7%20B%C4%B0LD%C4%B0R%C4%B0M%20Y%C3%96NET%C4%B0M%C4%B0%3C%2Ftext%3E%3Ctext%20x%3D%2288%22%20y%3D%22248%22%20font-size%3D%2276%22%20font-weight%3D%22750%22%20fill%3D%22%23f5f7ff%22%3EBildirim%20%C4%B0zi%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22302%22%20font-size%3D%2224%22%20fill%3D%22%23c1cbda%22%3Ev0.1%20%C2%B7%20Kaynak%20kod%20prototipi%3C%2Ftext%3E%3Crect%20x%3D%2292%22%20y%3D%22364%22%20width%3D%22365%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23e8c277%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22650%22%20font-size%3D%2219%22%20fill%3D%22%23a9b5c8%22%20letter-spacing%3D%222%22%3ETEMSiLi%20PROJE%20G%C3%96RSELi%3C%2Ftext%3E%3Crect%20x%3D%22655%22%20y%3D%22100%22%20width%3D%22430%22%20height%3D%22560%22%20rx%3D%2242%22%20fill%3D%22%23101724%22%20stroke%3D%22%23e8c277%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22684%22%20y%3D%22127%22%20width%3D%22372%22%20height%3D%22113%22%20rx%3D%2222%22%20fill%3D%22%23393020%22%2F%3E%3Ctext%20x%3D%22710%22%20y%3D%22197%22%20font-size%3D%2242%22%20fill%3D%22%23e8c277%22%3E%E2%97%89%3C%2Ftext%3E%3Ctext%20x%3D%22776%22%20y%3D%22195%22%20font-size%3D%2230%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f7ff%22%3EBildirim%20%C4%B0zi%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22266%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22307%22%20r%3D%2213%22%20fill%3D%22%23e8c277%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22315%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EBildirim%20ge%C3%A7mi%C5%9Fi%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22371%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22412%22%20r%3D%2213%22%20fill%3D%22%23e8c277%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22420%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3E%C4%B0%C5%9Flem%20gerekli%3C%2Ftext%3E%3Crect%20x%3D%22684%22%20y%3D%22476%22%20width%3D%22372%22%20height%3D%2282%22%20rx%3D%2218%22%20fill%3D%22%231c2535%22%2F%3E%3Ccircle%20cx%3D%22723%22%20cy%3D%22517%22%20r%3D%2213%22%20fill%3D%22%23e8c277%22%20opacity%3D%22.85%22%2F%3E%3Ctext%20x%3D%22750%22%20y%3D%22525%22%20font-size%3D%2223%22%20fill%3D%22%23e6edf7%22%3EAk%C4%B1ll%C4%B1%20filtreler%3C%2Ftext%3E%3Crect%20x%3D%22800%22%20y%3D%22625%22%20width%3D%22140%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22%23e8c277%22%20opacity%3D%22.7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+    "alt": "Bildirim İzi için temsili proje görseli",
+    "href": "#project-bildirim"
   }
 ];
 
@@ -101,7 +101,8 @@ function setPreview(index) {
   desc.textContent = p.description;
   number.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(PREVIEWS.length).padStart(2, '0');
   repoLink.href = p.href;
-  repoLink.setAttribute('aria-label', p.title + ' GitHub projesini aç');
+  repoLink.target = p.href.startsWith('#') ? '_self' : '_blank';
+  repoLink.setAttribute('aria-label', p.title + (p.href.startsWith('#') ? ' proje kartını aç' : ' GitHub projesini aç'));
   previewButtons.forEach(btn => {
     const selected = Number(btn.dataset.preview) === index;
     btn.classList.toggle('active', selected);
@@ -135,7 +136,7 @@ galleryFilters.forEach(btn => btn.addEventListener('click', () => {
     filter.setAttribute('aria-pressed', String(active));
   });
   cards.forEach(card => {
-    card.hidden = selectedCategory !== 'all' && card.dataset.category !== selectedCategory;
+    card.hidden = selectedCategory !== 'all' && !card.dataset.category.split(' ').includes(selectedCategory);
   });
 }));
 
